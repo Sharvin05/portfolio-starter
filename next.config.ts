@@ -31,6 +31,18 @@ const nextConfig: NextConfig = {
   turbopack: { resolveAlias: { "@content": contentEntry } },
   // Work used to be its own page; it's now a section on the home page.
   redirects: async () => [{ source: "/work", destination: "/#work", permanent: true }],
+  // No other site may frame these pages (clickjacking), and browsers must trust our content types.
+  headers: async () => [
+    {
+      source: "/:path*",
+      headers: [
+        { key: "Content-Security-Policy", value: "frame-ancestors 'none'" },
+        { key: "X-Frame-Options", value: "DENY" },
+        { key: "X-Content-Type-Options", value: "nosniff" },
+        { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+      ],
+    },
+  ],
 };
 
 export default nextConfig;

@@ -52,10 +52,10 @@ The dev server reloads as you save. Run `pnpm typecheck` to check nothing is mis
 
 ### 5. Set up the contact form
 
-Locally the form already works: messages are printed in the terminal instead of emailed. To receive real emails:
+Without keys, the form shows an error. To try it locally, put Cloudflare's [test keys](https://developers.cloudflare.com/turnstile/troubleshooting/testing/) in `.env.local`: messages are printed in the terminal instead of emailed. To receive real emails:
 
 1. **Cloudflare Turnstile** (spam protection): in the [Cloudflare dashboard](https://dash.cloudflare.com), open **Turnstile**, add your site, and copy the **site key** and **secret key**.
-2. **Resend** (email delivery): sign up at [resend.com](https://resend.com), verify your domain, and create an **API key**.
+2. **Resend** (email delivery): sign up at [resend.com](https://resend.com), open **API Keys**, and create a key with **Sending access**. Copy it right away, because it's only shown once.
 3. Add these to `.env.local` (and to your host when you deploy):
 
    | Variable | Value |
@@ -63,8 +63,8 @@ Locally the form already works: messages are printed in the terminal instead of 
    | `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | Turnstile site key |
    | `TURNSTILE_SECRET_KEY` | Turnstile secret key |
    | `RESEND_API_KEY` | Resend API key |
-   | `CONTACT_FROM_EMAIL` | Sender on your verified domain, e.g. `Portfolio <contact@your-domain.com>` |
-   | `CONTACT_TO_EMAIL` | The inbox that receives messages (never shown on the site) |
+   | `CONTACT_FROM_EMAIL` | `Portfolio <onboarding@resend.dev>`, which only delivers to your own Resend account email. To use another inbox, verify your domain in Resend and use a sender on it |
+   | `CONTACT_TO_EMAIL` | The inbox that receives messages (never shown on the site). With `onboarding@resend.dev`, this must be your Resend account email |
 
 ### 6. Deploy
 
