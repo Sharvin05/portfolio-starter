@@ -2,7 +2,23 @@
 
 A personal portfolio and resume site built with Next.js. All your details live in `src/content/`, so you can make it yours without touching the code.
 
-## Getting started
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSharvin05%2Fportfolio-starter&project-name=my-portfolio&repository-name=my-portfolio)
+
+## The easy way (no coding)
+
+You need free [GitHub](https://github.com) and [Vercel](https://vercel.com) accounts. Vercel's free plan is for personal, non-commercial sites.
+
+1. **Put it online.** Press **Deploy with Vercel** above. Vercel saves your own copy to your GitHub account and puts it online.
+2. **Make it yours.** Open your copy on GitHub, go to `src/content/`, open a file and press the pencil. Change only the words between the quotes, then press **Commit changes**. Your site updates by itself. Start with `profile.ts` (your name), `experience.ts` (your jobs) and `work.ts` (your work).
+3. **Turn on the contact form.** Get the keys in [step 5](#5-set-up-the-contact-form) below. Add them in your Vercel project under **Settings → Environment Variables**, then redeploy.
+
+Prefer to let AI do it? Ask [Claude Code](https://claude.com/claude-code):
+
+```text
+Clone https://github.com/Sharvin05/portfolio-starter and follow the README
+```
+
+## Getting started (for developers)
 
 ### 1. Requirements
 
