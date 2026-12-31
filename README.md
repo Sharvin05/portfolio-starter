@@ -56,6 +56,7 @@ Edit the files in `src/content/`:
 | `experience.ts` | Your jobs |
 | `skills.ts` | Your skills, grouped by category |
 | `education.ts` | Your degree and subjects |
+| `channels.ts` | Your YouTube, TikTok or other channels (hidden until you add a link) |
 | `contact.ts` | Contact section text and footer line |
 | `work.ts` | Your projects, with optional screenshots |
 | `interests.ts` | The `/interests` page and its card on the home page |

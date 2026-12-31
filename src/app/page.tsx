@@ -3,6 +3,7 @@ import { Background } from "@/components/Background";
 import { Hero } from "@/components/Hero";
 import { JsonLd } from "@/components/JsonLd";
 import { InterestsTeaser } from "@/components/InterestsTeaser";
+import { Channels } from "@/components/Channels";
 import { Contact } from "@/components/Contact";
 import { Education } from "@/components/Education";
 import { Experience } from "@/components/Experience";
@@ -27,6 +28,7 @@ export default function HomePage() {
         <Work />
         <Skills />
         <Education />
+        <Channels />
         <InterestsTeaser />
         <Contact />
       </main>

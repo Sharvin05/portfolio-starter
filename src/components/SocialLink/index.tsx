@@ -13,7 +13,7 @@ export function SocialLink({ link }: SocialLinkProps) {
       <span className={styles.icon}>
         <Icon name={link.icon} />
       </span>
-      <span className={styles.text}>
+      <span className={styles.text} translate="no">
         <b className={styles.label}>{link.label}</b>
         <small className={styles.display}>{link.display}</small>
       </span>

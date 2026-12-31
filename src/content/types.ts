@@ -20,7 +20,7 @@ export interface Role {
   era?: string;
 }
 
-export type SocialIcon = "linkedin" | "github" | "instagram";
+export type SocialIcon = "linkedin" | "github" | "instagram" | "youtube" | "tiktok";
 
 export interface SocialLink {
   label: string;
@@ -138,6 +138,12 @@ export interface SectionIntro {
   kicker: string;
   title: HeadlinePart[];
   lede: string;
+}
+
+/** The Channels section: where you post videos or other content. */
+export interface Channels extends SectionIntro {
+  /** Leave empty to hide the section. */
+  links: SocialLink[];
 }
 
 export interface InterestCard {
